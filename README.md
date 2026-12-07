@@ -2,6 +2,8 @@
 
 Swift Networking Types is a Swift package of common value types for networking code, such as IP addresses and port numbers.
 
+> [!IMPORTANT]
+> This package is under active development and has not yet reached a 1.0.0.
 ## Getting Started
 
 ### Prerequisites
